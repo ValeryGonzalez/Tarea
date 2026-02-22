@@ -8,5 +8,8 @@ void main(){
   String? pa = stdin.readLineSync();
    print("ingrese su segundo apellido:");
   String? sa = stdin.readLineSync();
-  
+  print("ingrese su edad:");
+  String? e = stdin.readLineSync();
+  print("ingrese su año de nacimiento:");
+  String? an = stdin.readLineSync();
 }
