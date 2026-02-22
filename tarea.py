@@ -8,3 +8,6 @@ print("escriba su segundo apellido:")
 sa = input() 
 print("escriba su edad:")
 e = input()
+print("escriba su año de nacimiento:")
+an = input()
+
