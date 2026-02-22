@@ -1,4 +1,4 @@
-mport 'dart:io';
+import 'dart:io';
 void main(){
   print("ingrese su primer nombre:");
   String? pn = stdin.readLineSync();
@@ -12,4 +12,5 @@ void main(){
   String? e = stdin.readLineSync();
   print("ingrese su año de nacimiento:");
   String? an = stdin.readLineSync();
+  print ("Hola $pn $sn $pa $sa, tienes $e y naciste en el año $an.");
 }
