@@ -10,4 +10,5 @@ print("escriba su edad:")
 e = input()
 print("escriba su año de nacimiento:")
 an = input()
-print = f"Hola {pn} {sn} {pa} {sa}, tienes {e} años y naciste en {an}."
+print(f"Hola {pn} {sn} {pa} {sa}, tienes {e} años y naciste en {an}.")
+
