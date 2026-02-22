@@ -6,4 +6,7 @@ void main(){
   String? sn = stdin.readLineSync();
   print("ingrese su primer apellido:");
   String? pa = stdin.readLineSync();
+   print("ingrese su segundo apellido:");
+  String? sa = stdin.readLineSync();
+  
 }
